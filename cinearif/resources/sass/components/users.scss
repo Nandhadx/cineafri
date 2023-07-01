@@ -1,0 +1,86 @@
+@use "../global/fonts"as font;
+@use "../global/dimensions"as points;
+@use "../global/colors"as colour;
+
+.user-basic {
+    position: relative;
+    letter-spacing: 2px;
+
+    &>p {
+        font-family: font.$antonioRegular;
+
+        &.name {
+            font-size: 22px;
+        }
+
+        &.skill {
+            font-size: 16px;
+        }
+    }
+
+    @media (min-width: points.$sm-min-width) {
+        position: absolute;
+        bottom: 5%;
+    }
+}
+
+.user-card {
+    .info-panel {
+        background: colour.$default-white;
+        height: 8.125rem; // 130px
+
+        a {
+            font-family: font.$antonioRegular;
+
+            &>.user-name {
+                color: colour.$default-black;
+                font-size: 1.6669rem; // 20pt
+
+                @media (min-width: points.$sm-min-width) {
+                    font-size: 1.3331rem; // 16pt
+                }
+
+                @media (min-width: points.$md-min-width) {
+                    font-size: 1.1669rem; // 14pt
+                }
+
+                @media (min-width: points.$xl-min-width) {
+                    font-size: 1.6669rem; // 20pt
+                }
+            }
+
+            &>.user-skill {
+                font-size: 1.3331rem; // 16pt
+                color: colour.$default-black;
+
+                @media (min-width: points.$sm-min-width) {
+                    font-size: 1rem; // 12pt
+                }
+
+                @media (min-width: points.$md-min-width) {
+                    font-size: 0.8331rem; // 10pt
+                }
+
+                @media (min-width: points.$xl-min-width) {
+                    font-size: 1.3331rem; // 16pt
+                }
+            }
+        }
+    }
+}
+
+.user-info {
+    font-family: font.$futuraLightBT;
+
+    p {
+        font-family: font.$antonioRegular;
+    }
+
+    .blog {
+        letter-spacing: normal;
+
+        p {
+            font-family: font.$futuraLightBT;
+        }
+    }
+}

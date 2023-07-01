@@ -1,0 +1,26 @@
+@use "../global/fonts"as font;
+
+@font-face {
+    font-family: font.$antonioRegular;
+    src: url(../../fonts/Antonio-Regular.ttf);
+}
+
+@font-face {
+    font-family: font.$antonioLight;
+    src: url(../../fonts/Antonio-Light.ttf);
+}
+
+@font-face {
+    font-family: font.$futuraMedium;
+    src: url(../../fonts/Futura-Medium.otf);
+}
+
+@font-face {
+    font-family: font.$futuraLightBT;
+    src: url(../../fonts/futura-light-bt.ttf);
+}
+
+@font-face {
+    font-family: font.$futuraBTLightCondensed;
+    src: url(../../fonts/FuturaCondensedBQ-Light.otf);
+}

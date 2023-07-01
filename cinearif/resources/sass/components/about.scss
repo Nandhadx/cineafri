@@ -1,0 +1,84 @@
+@use "../global/colors" as colour;
+@use "../global/placeholders";
+@use "../global/fonts" as font;
+@use "../global/dimensions" as points;
+
+#main {
+    .about-intro {
+        @extend %cine-text-color;
+        font-family: font.$antonioRegular;
+
+        &>p {
+            @extend %about-text;
+
+            &>a {
+                background-color: colour.$bright-orange;
+                text-decoration: none;
+                color: colour.$default-white;
+                border-radius: 10px;
+                padding: 1px 25px 1px 25px;
+                display: inline-block;
+
+                &:hover {
+                    @extend %highlight-text-hover;
+                }
+            }
+        }
+
+        &>a {
+            @extend %about-text;
+            @extend %highlight-text;
+
+            &:hover {
+                @extend %highlight-text-hover;
+            }
+        }
+    }
+
+    .founder-info {
+        color: colour.$default-white;
+
+        p {
+            font-family: font.$futuraMedium;
+            font-size: 1rem;
+            letter-spacing: 0px;
+
+            &>a {
+                background-color: transparent !important;
+                font-family: inherit !important;
+                font-size: inherit !important;
+                font-weight: inherit !important;
+                color: colour.$bright-orange;
+                text-decoration: none;
+            }
+
+            .dev {
+                color: colour.$default-white;
+                font-size: 1rem;
+            }
+        }
+
+        &>.title,
+        &>h1 {
+            font-family: font.$antonioRegular;
+            font-size: 21px;
+            letter-spacing: 2px;
+        }
+    }
+}
+
+.about-bg {
+    background-size: 0% !important;
+
+    .founder-content {
+        width: 100%;
+
+        @media (min-width: points.$sm-min-width) {
+            width: 50%;
+        }
+    }
+
+    @media (min-width: points.$sm-min-width) {
+        background-size: cover !important;
+    }
+}

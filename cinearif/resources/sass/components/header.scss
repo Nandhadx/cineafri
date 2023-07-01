@@ -1,0 +1,51 @@
+@use "../global/colors"as colour;
+@use "../global/placeholders";
+@use "../global/dimensions"as points;
+@use "../global/fonts"as font;
+
+#navbar {
+    background: colour.$header-gray;
+    border-bottom: 1px solid colour.$header-gray;
+
+    ul {
+        &>li {
+            @extend %link-list-style;
+
+            &.link-border {
+                border-color: colour.$cine-black !important;
+            }
+
+            &>a {
+                color: colour.$cine-black;
+                padding: 0 10px;
+
+                @media screen and #{points.$wxga-plus} {
+                    padding: 0 8px;
+                }
+
+                &.unique {
+                    color: colour.$text-orange;
+                }
+            }
+
+            @media screen and #{points.$wxga-plus} {
+                font-size: 0.56rem;
+            }
+
+            @media screen and #{points.$twentyInch} {
+                font-size: 11px;
+            }
+
+            @media screen and #{points.$twentyTwoInch} {
+                font-size: 12px;
+            }
+        }
+    }
+}
+
+#navbar-sm {
+    & * {
+        font-family: font.$futuraMedium;
+        text-transform: uppercase;
+    }
+}

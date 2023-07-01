@@ -1,0 +1,113 @@
+@use "../global/fonts" as font;
+@use "../global/placeholders";
+@use "../global/colors" as colour;
+
+#main {
+    .title-badge {
+        background: colour.$bright-orange;
+        color: colour.$default-white;
+        display: table;
+        @extend %fit-width-content;
+
+        &>span {
+            font-family: font.$antonioRegular;
+            font-size: 18px;
+            letter-spacing: 3px;
+        }
+    }
+}
+
+.btn-enter,
+.cine-alert-btn {
+    @extend %fit-width-content-btn;
+}
+
+a {
+    &.unique {
+        @extend %highlight-text;
+
+        &:hover {
+            @extend %highlight-text-hover;
+        }
+    }
+}
+
+.comment_box,
+.help-text {
+    font-family: font.$futuraLightBT;
+}
+
+.btn-contact,
+.cine-text,
+.thumb-text {
+    font-family: font.$antonioRegular;
+}
+
+.btn-orange {
+    background: colour.$bright-orange;
+    font-family: font.$antonioRegular;
+    color: colour.$default-white;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+input[type=file] {
+    &.cine-file-input::file-selector-button {
+        border-radius: 2px;
+        background: colour.$bright-orange;
+        color: colour.$default-white;
+        margin-left: .2%;
+        padding: 3px 5px 3px 5px;
+    }
+}
+
+.text-orange {
+    color: colour.$text-orange;
+}
+
+.border-orange {
+    border-color: colour.$bright-orange  !important;
+}
+
+.border-gray {
+    border-color: colour.$variant-two-gray  !important;
+}
+
+.border-white-smoke {
+    border-color: colour.$white-smoke  !important;
+}
+
+.border-header-gray {
+    border-color: colour.$header-gray  !important;
+}
+
+.cine-alert {
+    font-family: font.$futuraMedium;
+}
+
+.el {
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        font-family: font.$futuraMedium;
+        font-size: 18px;
+        letter-spacing: 2px;
+        padding-bottom: 15px;
+        color: colour.$bright-orange;
+    }
+
+    ul {
+        &>li {
+            font-family: font.$futuraLightBT;
+            font-size: 15px;
+        }
+    }
+}
+
+.bg-bright-orange {
+    background-color: colour.$bright-orange;
+}

@@ -1,0 +1,31 @@
+@use "../global/colors" as colour;
+@use "../global/fonts" as font;
+@use "../global/dimensions" as points;
+
+.bulletin {
+    font-family: font.$antonioRegular;
+    h1, h2, h3 {
+        color: colour.$default-white;
+        font-size: 1.5rem;
+        letter-spacing: 4px;
+        font-weight: bold;
+    }
+    h4, h5, h6 {
+        color: colour.$cine-black;
+        font-size: 1.3rem;
+        font-weight: bold;
+    }
+
+    p {
+        color: colour.$default-white;
+        letter-spacing: 1px;
+    }
+}
+
+.bulletin-img {
+    height: auto;
+
+    @media (min-width: points.$xl-min-width) {
+        height: 100%;
+    }
+}

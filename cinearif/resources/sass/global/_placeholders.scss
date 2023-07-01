@@ -1,0 +1,61 @@
+@use "./fonts" as font;
+@use "./colors" as colour;
+
+%fit-width-content-btn {
+	width: intrinsic;
+    width: fit-content;
+	width: -moz-fit-content;
+	width: -webkit-fit-content;
+	font-family: font.$antonioRegular;
+}
+
+%fit-width-content {
+	width: intrinsic;
+	width: fit-content;
+	width: -moz-fit-content;
+	width: -webkit-fit-content;
+}
+
+%cine-text-color {
+	color: colour.$cine-gray-two
+}
+
+%about-text {
+	font-size: 21px !important;
+	line-height: 35px;
+	margin: 0 0 10px;
+}
+
+%highlight-text {
+	color: colour.$text-orange;
+	text-decoration: none;
+}
+
+%highlight-text-hover {
+	color: colour.$hover-blue;
+}
+
+%link-list-style {
+	font-family: font.$futuraMedium;
+	font-weight: 100;
+	letter-spacing: 2px;
+	font-size: 0.67rem
+}
+
+%filter-inputs {
+	font-family: font.$antonioRegular;
+	color: colour.$cine-gray;
+	letter-spacing: 1px;
+}
+
+%post-title {
+	font-family: font.$antonioRegular;
+	color: colour.$variant-black;
+	letter-spacing: 1px;
+	text-decoration: none;
+}
+
+%form-input-text {
+	font-family: font.$antonioRegular;
+	color: colour.$variant-gray;
+}

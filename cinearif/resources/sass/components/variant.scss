@@ -1,0 +1,238 @@
+@use "../global/fonts" as font;
+@use "../global/colors" as colour;
+@use "../global/placeholders";
+@use "../global/functions" as fn;
+@use "../global/dimensions" as points;
+
+%full-opacity {
+    opacity: 1;
+}
+
+#main {
+    .th-container {
+        min-height: 59vh;
+    }
+
+    .form-contianer {
+        width: 100%;
+        border-radius: 40px;
+
+        .form-bg {
+            border-radius: 40px;
+
+            label {
+                font-size: 13px;
+                @extend %form-input-text;
+            }
+
+            input {
+                @extend %form-input-text;
+            }
+
+            select {
+                @extend %form-input-text;
+            }
+
+            textarea {
+                @extend %form-input-text;
+            }
+
+            .form-btn {
+                @include fn.is-form-btn-blue();
+            }
+
+            .form-btn-blue {
+                @include fn.is-form-btn-blue(true);
+            }
+
+            .upload-btn {
+                @extend %fit-width-content-btn;
+            }
+        }
+
+        @media (min-width: points.$sm-min-width) {
+            width: 28%;
+        }
+    }
+
+    .form-floating {
+        &>.form-control {
+            & :focus {
+                &~label {
+                    @extend %full-opacity;
+                }
+            }
+
+            & :not(:placeholder-shown) {
+                &~label {
+                    @extend %full-opacity;
+                }
+            }
+        }
+
+        &>.form-select {
+            &~label {
+                @extend %full-opacity;
+            }
+        }
+
+        &>input[type="file"] {
+            &~label {
+                @extend %full-opacity;
+            }
+        }
+    }
+
+    #modal {
+        .modal-body {
+            &>.img-container {
+                &>img {
+                    display: block;
+                    max-width: 100%;
+                }
+            }
+
+            .cropper-view-box {
+                outline-color: colour.$bright-orange;
+                outline-width: medium;
+            }
+
+            .cropper-point {
+                background-color: colour.$bright-orange;
+                opacity: 1 !important;
+            }
+        }
+
+        .modal-dialog {
+            max-width: 800px !important;
+        }
+
+        .modal-header {
+            .cropped-title {
+                font-family: font.$antonioRegular;
+            }
+        }
+
+        .modal-footer {
+            .button-crop {
+                background: colour.$bright-orange;
+                font-family: font.$antonioRegular;
+            }
+
+            .button-cancel {
+                font-family: font.$antonioRegular;
+            }
+        }
+    }
+
+    &.variant-bg {
+        background-size: cover !important;
+
+        .th-container {
+            min-height: 59vh;
+        }
+
+        ul {
+            &>li {
+                &>a {
+                    font-family: font.$antonioRegular;
+                    padding: 5px 25px;
+                    line-height: 45px;
+                    letter-spacing: 3px;
+                    font-size: 18px;
+                    color: colour.$cine-gray;
+                }
+            }
+        }
+
+        .form-contianer {
+            width: 100%;
+            border-radius: 40px;
+
+            .form-bg {
+                border-radius: 40px;
+                background: colour.$variant-white;
+
+                p {
+                    font-family: font.$futuraLightBT;
+
+                    &.p-diff {
+                        font-family: font.$antonioRegular;
+                        font-size: 13px;
+                        letter-spacing: 1px;
+                    }
+                }
+
+                label {
+                    @extend %form-input-text;
+                }
+
+                input {
+                    @extend %form-input-text;
+                }
+
+                select {
+                    @extend %form-input-text;
+                }
+
+                textarea {
+                    @extend %form-input-text;
+                }
+
+                .form-btn {
+                    @include fn.is-form-btn-blue();
+                }
+
+                .form-btn-blue {
+                    @include fn.is-form-btn-blue(true);
+                }
+            }
+
+            @media (min-width: points.$sm-min-width) {
+                width: 25%;
+            }
+        }
+
+        #modal {
+            .modal-body {
+                &>.img-container {
+                    &>img {
+                        display: block;
+                        max-width: 100%;
+                    }
+                }
+
+                .cropper-view-box {
+                    outline-color: colour.$bright-orange;
+                    outline-width: medium;
+                }
+
+                .cropper-point {
+                    background-color: colour.$bright-orange;
+                    opacity: 1 !important;
+                }
+            }
+
+            .modal-dialog {
+                max-width: 800px !important;
+            }
+
+            .modal-header {
+                .cropped-title {
+                    font-family: font.$antonioRegular;
+                }
+            }
+
+            .modal-footer {
+                .button-crop {
+                    background: colour.$bright-orange;
+                    font-family: font.$antonioRegular;
+                }
+
+                .button-cancel {
+                    font-family: font.$antonioRegular;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,70 @@
+@use "../global/colors" as colour;
+@use "../global/fonts" as font;
+@use "../global/placeholders";
+
+#footer {
+    background: colour.$footer-gray;
+
+    ul {
+        li {
+            @extend %link-list-style;
+
+            &.link-border {
+                border-color: colour.$default-white  !important;
+            }
+
+            a {
+                color: colour.$default-white;
+                padding: 0 10px;
+            }
+        }
+    }
+
+    .foot-border {
+        border-bottom: 2px dashed colour.$default-white;
+    }
+
+    a {
+        padding: 2px 15px;
+        line-height: 26px;
+    }
+
+    .btn-orange {
+        background: colour.$bright-orange;
+        letter-spacing: 3px;
+        font-family: font.$antonioRegular;
+        font-size: 14px;
+    }
+
+    .block-title {
+        font-size: 40px;
+        font-family: font.$antonioRegular;
+        color: colour.$cine-gray;
+        letter-spacing: 3px;
+    }
+
+    p {
+        color: colour.$default-white;
+        font-family: font.$antonioLight;
+        line-height: 25px;
+    }
+
+    .f-content {
+        h2 {
+            font-size: 40px;
+            font-family: font.$antonioRegular;
+            color: colour.$cine-gray;
+            letter-spacing: 3px;
+        }
+
+        p,
+        span,
+        a {
+            color: colour.$default-white  !important;
+            font-family: font.$antonioLight  !important;
+            line-height: 25px;
+            text-decoration: none !important;
+            background-color: transparent !important;
+        }
+    }
+}

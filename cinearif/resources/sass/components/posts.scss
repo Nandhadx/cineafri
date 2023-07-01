@@ -1,0 +1,26 @@
+@use "../global/placeholders";
+@use "../global/fonts"as font;
+
+.post-container {
+    .post-title {
+        @extend %post-title;
+        font-size: 22px;
+
+        &>a {
+            @extend %post-title;
+            font-size: 22px;
+        }
+    }
+
+    .post-info {
+        @extend %post-title;
+    }
+
+    .post-desc {
+        font-family: font.$futuraLightBT;
+
+        &>p {
+            font-family: font.$futuraLightBT;
+        }
+    }
+}

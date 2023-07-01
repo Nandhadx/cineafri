@@ -1,0 +1,16 @@
+@use "./fonts" as font;
+@use "./colors" as colour;
+
+@mixin is-form-btn-blue ($isBlue: false) {
+    @if $isBlue==true {
+        background: colour.$light-blue;
+    }
+
+    @else {
+        background: colour.$bright-orange;
+    }
+
+    font-family: font.$antonioRegular;
+    font-size: 14px;
+    letter-spacing: 3px;
+}

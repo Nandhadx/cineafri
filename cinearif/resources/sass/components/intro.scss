@@ -1,0 +1,39 @@
+@use "../global/fonts"as font;
+@use "../global/colors"as colour;
+@use "../global/dimensions"as points;
+@use "../global/placeholders";
+
+.slider {
+    .box {
+        background: colour.$transparent-cine-orange;
+        width: 50%;
+        min-height: 17%;
+        border-radius: 8%;
+
+        &>.logo {
+            margin-top: 1rem;
+
+            @media (min-width: points.$xl-min-width) {
+                margin-top: .5rem;
+            }
+        }
+
+        &>a {
+            @extend %fit-width-content-btn;
+        }
+
+        @media (min-width: points.$xl-min-width) {
+            width: 20%;
+            min-height: 26%;
+        }
+
+        @media (min-width: points.$md-min-width) {
+            min-height: 25%;
+        }
+    }
+
+    &>.slide {
+        width: points.$full-vw;
+        height: points.$full-vh;
+    }
+}

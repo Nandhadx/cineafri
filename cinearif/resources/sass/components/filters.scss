@@ -1,0 +1,18 @@
+@use "../global/placeholders";
+@use "../global/colors"as colour;
+
+.filter-label {
+    @extend %filter-inputs;
+}
+
+.filter-select {
+    @extend %filter-inputs;
+    width: 10px !important;
+    color: colour.$default-white;
+    background: url("/front_assets/images/icons8-menu-24.png") no-repeat right transparent;
+    background-size: 10px auto;
+
+    & > option {
+        background: colour.$bright-orange;
+    }
+}
